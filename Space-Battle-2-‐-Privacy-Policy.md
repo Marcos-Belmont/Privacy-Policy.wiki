@@ -1,0 +1,1 @@
+The only data that is collected and stored on the user's device is: The record, the sound volume and the selected spaceship.
